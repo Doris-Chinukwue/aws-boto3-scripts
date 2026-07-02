@@ -1,6 +1,6 @@
 # AWS Boto3 Scripts
 
-A collection of Python scripts that automate AWS tasks using boto3 — the official AWS SDK for Python.
+A collection of Python scripts that automate AWS tasks using boto3, the official AWS SDK for Python.
 
 ## Scripts
 
@@ -11,10 +11,10 @@ Connects to your AWS account and prints a real-time inventory of:
 
 ## Why this exists
 In cloud engineering, automating AWS tasks with Python is a core job skill. 
-These scripts prove you can interact with AWS programmatically — not just through the console.
+These scripts prove you can interact with AWS programmatically and  not just through the console.
 
 ## Prerequisites
-- Python 3.x
+- Python 3.12.9
 - boto3 (`pip install boto3`)
 - AWS CLI configured (`aws configure`)
 - IAM permissions: `s3:ListAllMyBuckets`, `ec2:DescribeInstances`
